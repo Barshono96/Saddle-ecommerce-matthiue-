@@ -1,0 +1,27 @@
+// {
+//   "editor.fontFamily": "'cascadia code', Consolas, 'Courier New', monospace",
+//   "codium.codeCompletion.enable": false
+// }
+
+{
+  "editor.fontFamily": "'cascadia code', Consolas, 'Courier New', monospace",
+
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "never",
+    "source.fixAll.eslint": "never"
+  },
+
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "prisma.pinToPrisma6": true
+}
